@@ -110,7 +110,7 @@
   <br/><br/>
 
   <h3>📊 STATISTICS</h3>
-  <img src="https://github-readme-stats.vercel.app/api?username=Kienxs&show_icons=true&theme=default&hide_border=true&hide_title=true&count_private=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kienxs&layout=compact&theme=default&hide_border=true&hide_title=true" height="150" alt="languages graph" />
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" height="165" alt="stats graph" />
+  <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" height="165" alt="languages graph" />
 
 </div>
