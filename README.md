@@ -29,7 +29,7 @@
     <tr>
       <td align="center" width="260">
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.Synerforge" target="_blank">
-          <img src="[LINK_ICON_SYNERFORGE](https://play-lh.googleusercontent.com/pcsb/AEecphadUJHeLB533TzB8G0MuBDm0k7bKWgcuwjz2xEgFrTxys_7ui8nhQ2RoTTaZfmDcCGw7Gz09W8Jpz3W1qLGBVp_GXeNzQ=s48-rw)" width="84" height="84" alt="Synerforge Icon" /><br/>
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphadUJHeLB533TzB8G0MuBDm0k7bKWgcuwjz2xEgFrTxys_7ui8nhQ2RoTTaZfmDcCGw7Gz09W8Jpz3W1qLGBVp_GXeNzQ=s180-rw" width="84" height="84" alt="Synerforge Icon" /><br/>
           <b>Synerforge</b>
         </a><br/>
         <sub>Pixel Roguelike Action RPG</sub><br/><br/>
@@ -39,7 +39,7 @@
       </td>
       <td align="center" width="260">
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.ReelLegendIdleFishing" target="_blank">
-          <img src="LINK_ICON_REEL_LEGEND" width="84" height="84" alt="Reel Legend: Idle Fishing Icon" /><br/>
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbironNTLuy8UZ8mz3v5_T11BSIkiVoqmcnoMmzEKeze78lyW5lU7ItCfpq8XZiY9kqWz-mtMYtplxDfIPlyKtLG_YoNVs=s180-rw" width="84" height="84" alt="Reel Legend: Idle Fishing Icon" /><br/>
           <b>Reel Legend: Idle Fishing</b>
         </a><br/>
         <sub>Pixel Idle Fishing RPG</sub><br/><br/>
