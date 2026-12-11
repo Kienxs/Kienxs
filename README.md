@@ -24,16 +24,41 @@
 
   <br/>
 
+  <h3>🎮 PUBLISHED GAMES ON GOOGLE PLAY</h3>
+  <table>
+    <tr>
+      <td align="center" width="260">
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.Synerforge" target="_blank">
+          <img src="LINK_ICON_SYNERFORGE" width="84" height="84" alt="Synerforge Icon" /><br/>
+          <b>Synerforge</b>
+        </a><br/>
+        <sub>Pixel Roguelike Action RPG</sub><br/><br/>
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.Synerforge" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=34A853" height="28" />
+        </a>
+      </td>
+      <td align="center" width="260">
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.ReelLegendIdleFishing" target="_blank">
+          <img src="LINK_ICON_REEL_LEGEND" width="84" height="84" alt="Reel Legend: Idle Fishing Icon" /><br/>
+          <b>Reel Legend: Idle Fishing</b>
+        </a><br/>
+        <sub>Pixel Idle Fishing RPG</sub><br/><br/>
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.ReelLegendIdleFishing" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=34A853" height="28" />
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <h3>🚀 OTHER PROJECTS & WEB GAMES</h3>
   <a href="https://huggingface.co/spaces/kienxs/ai-traffic-vn" target="_blank">
     <img src="https://img.shields.io/badge/AI_Traffic_Predictor-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="35" />
   </a>
   &nbsp;
   <a href="https://titan-battle.fly.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Play_Titan_Battle-DC143C?style=for-the-badge&logo=google-play&logoColor=white" height="35" />
-  </a>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.Synerforge" target="_blank">
-    <img src="https://img.shields.io/badge/Play_Synerforge-DC143C?style=for-the-badge&logo=google-play&logoColor=white" height="35" />
+    <img src="https://img.shields.io/badge/Play_Titan_Battle-DC143C?style=for-the-badge&logo=gamepad&logoColor=white" height="35" />
   </a>
   &nbsp;
   <a href="https://kien-weather.vercel.app" target="_blank">
@@ -47,7 +72,6 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kienxs292005@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" />
   </a>
-
 
   <br/><br/><br/>
 
