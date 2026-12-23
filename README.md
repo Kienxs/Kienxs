@@ -51,7 +51,7 @@
       </td>
       <td align="center" width="240">
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.MIMOTinyBridge" target="_blank">
-          <img src="LINK_ICON_MIMO_TINY_BRIDGE" width="84" height="84" alt="MIMO: Tiny Bridge Icon" /><br/>
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbtqxUrDuKP3D7EwLoboq8wa5rMH013W4ne_vSMpiv2aQpC1H2JLOBcJjjQEobDAST55ZF5xP9b1L5ayk5R3dJQEIUwF7w=s48-rw" width="84" height="84" alt="MIMO: Tiny Bridge Icon" /><br/>
           <b>MIMO: Tiny Bridge</b>
         </a><br/>
         <sub>Mô tả ngắn (vd: Casual Puzzle Game)</sub><br/><br/>
