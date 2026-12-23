@@ -29,7 +29,7 @@
   <h3>🎮 PUBLISHED GAMES ON GOOGLE PLAY</h3>
   <table>
     <tr>
-      <td align="center" width="260">
+      <td align="center" width="240">
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.Synerforge" target="_blank">
           <img src="https://play-lh.googleusercontent.com/pcsb/AEecphadUJHeLB533TzB8G0MuBDm0k7bKWgcuwjz2xEgFrTxys_7ui8nhQ2RoTTaZfmDcCGw7Gz09W8Jpz3W1qLGBVp_GXeNzQ=s180-rw" width="84" height="84" alt="Synerforge Icon" /><br/>
           <b>Synerforge</b>
@@ -39,13 +39,23 @@
           <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=34A853" height="28" />
         </a>
       </td>
-      <td align="center" width="260">
+      <td align="center" width="240">
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.ReelLegendIdleFishing" target="_blank">
           <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbironNTLuy8UZ8mz3v5_T11BSIkiVoqmcnoMmzEKeze78lyW5lU7ItCfpq8XZiY9kqWz-mtMYtplxDfIPlyKtLG_YoNVs=s180-rw" width="84" height="84" alt="Reel Legend: Idle Fishing Icon" /><br/>
           <b>Reel Legend: Idle Fishing</b>
         </a><br/>
         <sub>Pixel Idle Fishing RPG</sub><br/><br/>
         <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.ReelLegendIdleFishing" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=34A853" height="28" />
+        </a>
+      </td>
+      <td align="center" width="240">
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.MIMOTinyBridge" target="_blank">
+          <img src="LINK_ICON_MIMO_TINY_BRIDGE" width="84" height="84" alt="MIMO: Tiny Bridge Icon" /><br/>
+          <b>MIMO: Tiny Bridge</b>
+        </a><br/>
+        <sub>Mô tả ngắn (vd: Casual Puzzle Game)</sub><br/><br/>
+        <a href="https://play.google.com/store/apps/details?id=com.KXSStudio.MIMOTinyBridge" target="_blank">
           <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=34A853" height="28" />
         </a>
       </td>
